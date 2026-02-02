@@ -1,0 +1,8 @@
+.vscode/
+build/
+log/
+install/
+log/
+*.pyc
+*.db
+*.vc.db
